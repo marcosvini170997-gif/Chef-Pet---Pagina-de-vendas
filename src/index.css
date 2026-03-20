@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre+Baskerville", serif;
+  
+  --color-chef-green: #76b82a;
+  --color-pet-orange: #f39200;
+  --color-forest-dark: #1a3c1a;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-stone-900 bg-stone-50;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+.bg-warm-gradient {
+  background: radial-gradient(circle at top right, #fdfcfb 0%, #f5f5f0 100%);
+}
+
+.text-gradient-chef {
+  background: linear-gradient(to bottom, #76b82a, #5a8d20);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

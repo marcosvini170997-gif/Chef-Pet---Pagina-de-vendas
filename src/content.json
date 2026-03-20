@@ -1,0 +1,87 @@
+{
+  "product": {
+    "name": "Chef Pet – Alimentación Natural para Mascotas",
+    "tagline": "Alimentación Natural",
+    "price": 9.90,
+    "currency": "USD",
+    "original_price": 60.00,
+    "guarantee_days": 7
+  },
+  "copy": {
+    "headline": "Chef Pet – Alimentación Natural para Mascotas",
+    "subheadline": "Descubre cómo preparar comidas naturales, saludables y balanceadas para tu perro o gato desde casa. Una guía completa que te enseña paso a paso a mejorar la alimentación de tu mascota usando ingredientes reales, sin químicos ni complicaciones.",
+    "problem": {
+      "title": "La mayoría de los dueños ama a sus mascotas… pero sin saberlo, les están dando alimentos que pueden perjudicar su salud.",
+      "commercial_products_contain": [
+        "Conservantes artificiales",
+        "Ingredientes de baja calidad",
+        "Sustancias que afectan el organismo con el tiempo"
+      ],
+      "consequences": [
+        "Problemas digestivos",
+        "Alergias constantes",
+        "Falta de energía",
+        "Caída de pelo",
+        "Enfermedades a largo plazo"
+      ],
+      "message": "Tu mascota depende totalmente de lo que tú decides darle."
+    },
+    "solution": {
+      "title": "Aquí es donde entra: Chef Pet – Alimentación Natural para Mascotas",
+      "description": "Un ebook práctico y completo que te enseña cómo alimentar correctamente a tu mascota con comida natural."
+    },
+    "benefits": [
+      "Mejorar la salud general de tu mascota",
+      "Aumentar su energía y vitalidad",
+      "Fortalecer su sistema inmunológico",
+      "Mejorar el brillo del pelaje",
+      "Reducir problemas digestivos",
+      "Darle una vida más larga y saludable ❤️"
+    ],
+    "content_details": [
+      {
+        "title": "Recetas Naturales",
+        "description": "Para perros y gatos con ingredientes reales."
+      },
+      {
+        "title": "Guía de Ingredientes",
+        "description": "Alimentos recomendados y prohibidos."
+      },
+      {
+        "title": "Paso a Paso",
+        "description": "Guías prácticas fáciles de seguir."
+      },
+      {
+        "title": "Recetas Rápidas",
+        "description": "Opciones para el día a día sin complicaciones."
+      }
+    ],
+    "bonuses": [
+      {
+        "id": 1,
+        "title": "Snacks rápidos en 5 minutos",
+        "description": "Aprende a preparar snacks saludables y deliciosos en pocos minutos.",
+        "features": [
+          "Perfecto para premios",
+          "Ingredientes simples",
+          "Preparación rápida"
+        ],
+        "value": 15.00
+      },
+      {
+        "id": 2,
+        "title": "Plan semanal listo para usar",
+        "description": "Un sistema completo para organizar la alimentación de tu mascota.",
+        "features": [
+          "Menú semanal estructurado",
+          "Fácil de seguir",
+          "Alimentación equilibrada"
+        ],
+        "value": 20.00
+      }
+    ],
+    "cta": "ACCEDE AHORA",
+    "urgency": "Esta oferta es por tiempo limitado. No te quedes atrás.",
+    "closing": "Tu mascota confía en ti… Dale lo mejor. Haz el cambio hoy con: Chef Pet – Alimentación Natural para Mascotas"
+  }
+}
